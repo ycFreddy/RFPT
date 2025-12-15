@@ -1,22 +1,22 @@
-# 🤖 Interface gradio avec Mistral-3-3B-Instruct-2512 sur vLLM - GPU de 12Go
+# 🤖 La Reconnaissance Faciale Pour Tous
 
-Une interface utilisateur pour interagir avec le modèle [Mistral-3-3B-Instruct-2512](https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512 "Ministral-3-3B-Instruct-2512") via vLLM, avec support des images et paramétrage de la température.
+Deux petits scripts pour vous aider à bien démarrer dans la Reconnaissance Faciale Pour Tous
+Réalisés avec amour avec l'aide de :
+- [Ultralytics](https://github.com/ultralytics/ultralytics/tree/main "ultralytics")
+- [Florence-2-Vision](https://github.com/anyantudre/Florence-2-Vision-Language-Model/tree/main "Florence-2-Vision")
+
 
 ## 📸 Illustration
 
-![Interface vLLM](default.png)
+![Interface vLLM](default.jpg)
 
 ## 🔧 Installation
-
-### Prérequis
-- [vLMM](https://github.com/vllm-project/vllm "vLLM")
-- [Gradio](https://github.com/gradio-app/gradio "Gradio")
 
 ### Étapes d'installation
 
 1. **Cloner le dépôt** :
     ```bash
-    git clone https://github.com//ycFreddy/vLLM-interface.git
+    git clone https://github.com//ycFreddy/RFPT.git
     cd vllm-interface
     ```
 2. **Installer les dépendances** :
@@ -26,11 +26,11 @@ Une interface utilisateur pour interagir avec le modèle [Mistral-3-3B-Instruct-
   
  ### Lancer l'interfcae
 
-1. **Lancer vLLM** :
+1. **Lancer RFPT sur une image** :
     ```bash
-    vllm serve mistralai/Ministral-3-3B-Instruct-2512 --tokenizer_mode mistral --config_format mistral --load_format mistral --enable-auto-tool-choice --tool-call-parser mistral --gpu-memory-utilization 0.85 --max-model-len 32768
+    python RFPT-img.py
     ```
-2. **Lancer l'interface** :
+2. **Lancer RFPT sur une vidéo (qui dans la réalité pourra être un flux vidéo)** :
     ```bash
-    python vLLM-interface.py
+    python RFPT-vid.py
     ```
