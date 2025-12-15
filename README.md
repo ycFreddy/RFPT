@@ -17,7 +17,7 @@ réalisés avec amour avec l'aide de :
 1. **Cloner le dépôt** :
     ```bash
     git clone https://github.com//ycFreddy/RFPT.git
-    cd vllm-interface
+    cd RFPT
     ```
 2. **Installer les dépendances** :
     ```bash
