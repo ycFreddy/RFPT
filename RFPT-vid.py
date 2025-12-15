@@ -1,39 +1,3 @@
-"""
-# Result format 😀
-{
-    "<OD>": {
-        "bboxes": [[x1, y1, x2, y2], ...],
-        "labels": ["label1", "label2", ...]
-    }
-}
-pip install transformers==4.49.0 ultralytics
-
-
-"""
-# Result format 😀
-{
-    "<DENSE_REGION_CAPTION>": {
-        "bboxes": [[x1, y1, x2, y2], ...],
-        "labels": ["label1", "label2", ...]
-    }
-}
-"""
-
-task_prompt = "<DENSE_REGION_CAPTION>"
-image = read_image()
-
-results = inference(image, task_prompt)["<DENSE_REGION_CAPTION>"]
-
-# Plot the results on an image
-annotator = Annotator(image)  # initialize Ultralytics annotator
-
-for idx, (box, label) in enumerate(zip(results["bboxes"], results["labels"])):
-    annotator.box_label(box, label=label, color=colors(idx, True))
-
-Image.fromarray(annotator.result())  # display the output
-
-"""
- 
 import cv2
 import numpy as np
 import torch
@@ -104,13 +68,13 @@ task_prompt = "<OD>"
 
 # Download and read the demo video file
 url = "https://github.com/ultralytics/notebooks/releases/download/v0.0.0"
-safe_download(f"solutions-ci-demo.mp4")
+safe_download(f"<votre_video>")
 
-cap = cv2.VideoCapture("solutions-ci-demo.mp4")
+cap = cv2.VideoCapture("<votre_video>")
 
 # Video writer
 w, h, fps = (int(cap.get(x)) for x in (cv2.CAP_PROP_FRAME_WIDTH, cv2.CAP_PROP_FRAME_HEIGHT, cv2.CAP_PROP_FPS))
-video_writer = cv2.VideoWriter("florence-2-output.avi", cv2.VideoWriter_fourcc(*"mp4v"), fps, (w, h))
+video_writer = cv2.VideoWriter("<votre_video>-output", cv2.VideoWriter_fourcc(*"mp4v"), fps, (w, h))
 
 # Process video
 while cap.isOpened():
