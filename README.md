@@ -1,7 +1,7 @@
 # 🤖 La Reconnaissance Faciale Pour Tous
 
 Deux petits scripts pour vous aider à bien démarrer dans la Reconnaissance Faciale Pour Tous
-Réalisés avec amour avec l'aide de :
+réalisés avec amour avec l'aide de :
 - [Ultralytics](https://github.com/ultralytics/ultralytics/tree/main "ultralytics")
 - [Florence-2-Vision](https://github.com/anyantudre/Florence-2-Vision-Language-Model/tree/main "Florence-2-Vision")
 
